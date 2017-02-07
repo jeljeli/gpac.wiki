@@ -3,7 +3,7 @@
 1. In android manifest add `android:debuggable="true"`
 2. In gpac_build android add the option `NDK_DEBUG=1` to `ndk-build` command
 3. In Application.mk replace APP_OPTIM := release with APP_OPTIM := debug
-4. In Android.mk the code below to ensure that the build will not be stripped:
+4. In Android.mk add the code below to ensure that the build will not be stripped:
    `ifeq ($(APP_OPTIM),debug)
       cmd-strip := 
     endif`
